@@ -1,8 +1,8 @@
 command_id: 7E0.0144
 test_cases:
 - expected_values:
-    EQ_RAT: 0.79425
-  response: 7E804414465AA
+    EQ_RAT: 0.79364
+  response: '7E80441446596'
 - expected_values:
     EQ_RAT: 0.81244
   response: 7E804414467FE
@@ -10,5 +10,5 @@ test_cases:
     EQ_RAT: 1.00781
   response: '7E80441448100'
 - expected_values:
-    EQ_RAT: 1.79932
-  response: 7E8044144E650
+    EQ_RAT: 1.8396
+  response: 7E8044144EB78
