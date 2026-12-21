@@ -4,5 +4,8 @@ test_cases:
     A4_DRIVE_TIME_SPORT: 1.2
   response: '7E90462030403'
 - expected_values:
+    A4_DRIVE_TIME_SPORT: 4.8
+  response: 7E9046203040C
+- expected_values:
     A4_DRIVE_TIME_SPORT: 6.8
   response: '7E90462030411'
