@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221154
+test_cases:
+- expected_values:
+    A4_EM_TORQ_2: 2.9375
+  response: 7E805621154005E
+- expected_values:
+    A4_EM_TORQ_2: 112
+  response: 7E8056211540E00
+- expected_values:
+    A4_EM_TORQ_2: -104.34375
+  response: 7E805621154F2F5
+- expected_values:
+    A4_EM_TORQ_2: -6.75
+  response: 7E805621154FF28

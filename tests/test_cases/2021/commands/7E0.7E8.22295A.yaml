@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22295A
+test_cases:
+- expected_values:
+    A4_ODO: 45314
+  response: 7E80662295A00B102
+- expected_values:
+    A4_ODO: 65050
+  response: 7E80662295A00FE1A
+- expected_values:
+    A4_ODO: 65071
+  response: 7E80662295A00FE2F
