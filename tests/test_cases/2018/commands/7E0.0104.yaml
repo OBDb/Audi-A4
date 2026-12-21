@@ -6,3 +6,23 @@ test_cases:
 - expected_values:
     LOAD_PCT: 99.60784
   response: 7E8034104FE
+- expected_values:
+    LOAD_PCT: 0
+  response: |-
+    7E903410400
+    7E803410400
+- expected_values:
+    LOAD_PCT: 73.72549
+  response: |-
+    7E9034104C1
+    7E8034104BC
+- expected_values:
+    LOAD_PCT: 77.64706
+  response: |-
+    7E9034104C9
+    7E8034104C6
+- expected_values:
+    LOAD_PCT: 28.23529
+  response: |-
+    > 7DF.0104
+    7E803410448
