@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.22106A
+test_cases:
+- expected_values:
+    A4_RESERVE_TQ: 1830
+  response: 7E90562106A0726

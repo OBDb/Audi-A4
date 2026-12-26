@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22118A
+test_cases:
+- expected_values:
+    A4_PQ35_CAMS_EDGE_POS_3: -32
+  response: 7E80562118A0000

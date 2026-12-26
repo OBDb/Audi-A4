@@ -1,0 +1,8 @@
+command_id: 7E1.7E9.220805
+test_cases:
+- expected_values:
+    A4_BRAKE_LIGHT_ON: 0
+    A4_BRAKE_LIGHT_ON_VALID: 0
+    A4_BRAKE_PRESSED: 1
+    A4_BRAKE_PRESSED_VALID: 0
+  response: '7E90462080502'

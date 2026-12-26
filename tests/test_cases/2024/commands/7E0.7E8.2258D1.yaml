@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2258D1
+test_cases:
+- expected_values:
+    A4_ENG_OIL_LEVEL: 9.92
+  response: |-
+    7E810116258D10000CD
+    7E821160000CD1203E0
+    7E82200030007000000

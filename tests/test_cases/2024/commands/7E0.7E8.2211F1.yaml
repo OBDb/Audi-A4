@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2211F1
+test_cases:
+- expected_values:
+    A4_PQ35_TRANS_IN_SPD: 6074.5
+  response: 7E8056211F12F75

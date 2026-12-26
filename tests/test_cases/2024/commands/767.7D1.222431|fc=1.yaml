@@ -1,0 +1,6 @@
+command_id: 767.7D1.222431|fc=1
+test_cases:
+- expected_values:
+    A4_GPS_SATS_TRACKED: 35
+    A4_GPS_SATS_VISIBLE: 4
+  response: 7D10662243104231F

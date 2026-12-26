@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2211CE
+test_cases:
+- expected_values:
+    A4_LOW_FUEL_P_CMD: 525.7
+  response: 7E8056211CE1489

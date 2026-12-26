@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2210D5
+test_cases:
+- expected_values:
+    A4_LAMBDA_ACT: 0
+  response: 7E8056210D50000

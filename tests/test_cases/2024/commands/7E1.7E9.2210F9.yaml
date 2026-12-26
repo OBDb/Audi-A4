@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.2210F9
+test_cases:
+- expected_values:
+    A4_PQ35_DL382_CLUTCH_1_ACTUAL_P_RAW_VALUE: 5.7
+  response: 7E9046210F943

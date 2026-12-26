@@ -1,0 +1,5 @@
+command_id: 746.7B0.222605|fc=1
+test_cases:
+- expected_values:
+    A4_CLIMATE_REFRIG_P: 6
+  response: 7B0046226051E

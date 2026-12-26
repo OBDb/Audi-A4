@@ -1,0 +1,5 @@
+command_id: 714.77E.221014
+test_cases:
+- expected_values:
+    A4_AAT: 15
+  response: '77E0462101482'

@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221002
+test_cases:
+- expected_values:
+    A4_AC_COMP_T: 0
+  response: '7E8056210020000'

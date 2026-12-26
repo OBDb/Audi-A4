@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2215AA
+test_cases:
+- expected_values:
+    A4_PQ35_SELECTED_GEAR: 3
+  response: 7E8056215AA03C9

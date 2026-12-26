@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22F431
+test_cases:
+- expected_values:
+    A4_CLR_DIST: 5482
+  response: 7E80562F431156A

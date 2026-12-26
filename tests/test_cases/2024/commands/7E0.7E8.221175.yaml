@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221175
+test_cases:
+- expected_values:
+    A4_INTEGRATED_MASS_AIR: 23301.6246
+  response: 7E805621175FFFF

@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.2210ED
+test_cases:
+- expected_values:
+    A4_PQ35_CLUTCH_2_FAILED_ADAPTS_COUNTER: 480
+  response: 7E9056210ED01E0

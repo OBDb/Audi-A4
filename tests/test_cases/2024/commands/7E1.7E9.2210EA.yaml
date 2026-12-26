@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.2210EA
+test_cases:
+- expected_values:
+    A4_PQ35_CLUTCH_2_SUCCESSFUL_ADAPTS_COUNTER: 57345
+  response: 7E9056210EA01E0

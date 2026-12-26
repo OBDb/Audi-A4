@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221026
+test_cases:
+- expected_values:
+    A4_MQB_MAF_1_B1_RAW: 0
+  response: '7E8056210260000'

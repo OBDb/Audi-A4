@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22105E|din=03
+test_cases:
+- expected_values:
+    A4_PQ35_BAT_V_2: 0
+  response: 7E80762105E00000000

@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2211DC
+test_cases:
+- expected_values:
+    A4_MAP_RAW: 918.20312
+  response: 7E8056211DC2DE9

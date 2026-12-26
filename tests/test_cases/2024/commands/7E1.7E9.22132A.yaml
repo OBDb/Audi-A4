@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.22132A
+test_cases:
+- expected_values:
+    A4_MQB_DL382_P_SENSOR_1_T: 45
+  response: 7E90562132A002D

@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22F41F
+test_cases:
+- expected_values:
+    A4_RUNTM: 1975
+  response: 7E80562F41F07B7

@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221724
+test_cases:
+- expected_values:
+    A4_EARLY_IGN_CNT_CYL_4: 42
+  response: 7E805621724002A

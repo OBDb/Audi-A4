@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2214D1
+test_cases:
+- expected_values:
+    A4_PQ35_PRE_INJ_2_DURATION: -7.7832
+  response: 7E8056214D1B3FE

@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221793|din=03
+test_cases:
+- expected_values:
+    A4_OIL_ASH_LIM: 0
+  response: '7E8056217930000'

@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221125
+test_cases:
+- expected_values:
+    A4_CAM_ADPT_INT_BANK_1: 0.21973
+  response: 7E805621125000A

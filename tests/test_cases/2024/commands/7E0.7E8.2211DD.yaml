@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2211DD
+test_cases:
+- expected_values:
+    A4_INT_MANIFOLD_P_CMD: 902.96875
+  response: 7E8056211DD2D26
