@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     A4_DRIVE_TIME: 872.5
   response: 7E9056203020DA2
+- expected_values:
+    A4_DRIVE_TIME: 1991.25
+  response: 7E9056203021F1D

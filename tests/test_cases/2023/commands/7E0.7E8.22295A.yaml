@@ -9,3 +9,9 @@ test_cases:
 - expected_values:
     A4_ODO: 54288
   response: 7E80662295A00D410
+- expected_values:
+    A4_ODO: 484
+  response: 7E80762295A0001E42D
+- expected_values:
+    A4_ODO: 484
+  response: 7E80762295A0001E42E
