@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     A4_FUEL_CONS: 8.11
   response: 7E80562113F032B
+- expected_values:
+    A4_FUEL_CONS: 13.76
+  response: 7E80562113F0560

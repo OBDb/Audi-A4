@@ -5,3 +5,8 @@ test_cases:
   response: |-
     778100C625036007200
     778217C01EC023600AA
+- expected_values:
+    A4_HUMIDITY_SENS_REL: 62.37
+  response: |-
+    778100C625036007200
+    778217E01EE023600AA

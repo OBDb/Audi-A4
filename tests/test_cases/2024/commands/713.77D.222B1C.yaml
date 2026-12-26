@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     A4_TIRE_FR_SPD: 213.8
   response: 77D05622B1C085A
+- expected_values:
+    A4_TIRE_FR_SPD: 214.1
+  response: 77D05622B1C085D

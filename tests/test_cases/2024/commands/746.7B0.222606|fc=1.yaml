@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     A4_CLIMATE_RAD_FAN_ACT_DUTY: 0
   response: 7B0056226060064
+- expected_values:
+    A4_CLIMATE_RAD_FAN_ACT_DUTY: 0
+  response: 7B005622606006E

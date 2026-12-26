@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     A4_OUTSIDE_T_SYSTEM: 15.4
   response: 7B00562260A009A
+- expected_values:
+    A4_OUTSIDE_T_SYSTEM: 15.6
+  response: 7B00562260A009C
