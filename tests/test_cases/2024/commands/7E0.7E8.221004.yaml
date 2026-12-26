@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221004
+test_cases:
+- expected_values:
+    A4_AAT_V2: 1.42969
+  response: 7E80562100400B7

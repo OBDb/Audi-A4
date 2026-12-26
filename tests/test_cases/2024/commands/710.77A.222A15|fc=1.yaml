@@ -1,0 +1,5 @@
+command_id: 710.77A.222A15|fc=1
+test_cases:
+- expected_values:
+    A4_ENERGY_BALANCE_LAST: 1.8
+  response: 77A05622A1500B4

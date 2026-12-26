@@ -1,0 +1,5 @@
+command_id: 746.7B0.222606|fc=1
+test_cases:
+- expected_values:
+    A4_CLIMATE_RAD_FAN_ACT_DUTY: 0
+  response: 7B0056226060064

@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221341
+test_cases:
+- expected_values:
+    A4_PQ35_CAMS_END: -125.6
+  response: 7E805621341FD8C

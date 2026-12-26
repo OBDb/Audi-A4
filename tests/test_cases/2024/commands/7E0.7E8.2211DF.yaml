@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2211DF
+test_cases:
+- expected_values:
+    A4_POWERTRAIN_OVERALL: 1.83
+  response: 7E8056211DF00B7

@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221221
+test_cases:
+- expected_values:
+    A4_PQ35_ACCEL_PED_1: -2.6
+  response: 7E805621221FFF3

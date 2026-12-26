@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.220301
+test_cases:
+- expected_values:
+    A4_CTRL_MODULE_T_7E1: 43
+  response: '7E90462030153'

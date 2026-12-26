@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2211B8
+test_cases:
+- expected_values:
+    A4_AIR_LEAKAGE: 4.8
+  response: 7E8056211B80030

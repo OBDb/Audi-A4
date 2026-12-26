@@ -1,0 +1,5 @@
+command_id: 710.77A.222A0F
+test_cases:
+- expected_values:
+    A4_SSB_AH: 34
+  response: 77A04622A0F22

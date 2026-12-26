@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.221004
+test_cases:
+- expected_values:
+    A4_TIRE_RL_SPD_V3: 119.3
+  response: 7E90562100404A9

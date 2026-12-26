@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221200
+test_cases:
+- expected_values:
+    A4_EA888B_BOOST_P_CTRL_1: 2.81
+  response: '7E80462120001'

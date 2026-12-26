@@ -1,0 +1,5 @@
+command_id: 746.7B0.22260C|fc=1
+test_cases:
+- expected_values:
+    A4_CLIMATE_FR_L_DEFL_T: 0.33333
+  response: 7B00562260C0114

@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221224
+test_cases:
+- expected_values:
+    A4_TQ_LOSS_ADPT_GEAR: 0.8
+  response: '7E8056212240008'

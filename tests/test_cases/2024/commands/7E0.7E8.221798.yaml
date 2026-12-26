@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221798
+test_cases:
+- expected_values:
+    A4_MQB_CHARGE_AIR_T_TUBROCHARGER_OUTLET_CALCULATED: null
+  response: '7E8056217980000'
