@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     A4_DASH_OIL_THERMAL_WEAR: 69
   response: 77E0562224B0045
+- expected_values:
+    A4_DASH_OIL_THERMAL_WEAR: 70
+  response: 77E0562224B0046

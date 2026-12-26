@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     A4_ODO_HD: 53728.148
   response: 7E8076211600333D394
+- expected_values:
+    A4_ODO_HD: 53734.916
+  response: 7E8076211600333EE04

@@ -2,4 +2,7 @@ command_id: 746.7B0.2227C4|fc=1
 test_cases:
 - expected_values:
     A4_WNDSHLD_TEMP: 32.048
+  response: 7B0076227C47B801F80
+- expected_values:
+    A4_WNDSHLD_TEMP: 32.048
   response: 7B0076227C47BC01F00

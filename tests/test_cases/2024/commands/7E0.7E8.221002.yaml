@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     A4_AC_COMP_T: 0
   response: '7E8056210020000'
+- expected_values:
+    A4_AC_COMP_T: 0.3
+  response: '7E8056210020003'

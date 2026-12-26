@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     A4_EOT: 72
   response: 77E0462202F82
+- expected_values:
+    A4_EOT: 73
+  response: 77E0462202F83

@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     A4_ODO_MILEAGE_HR: 53876.71
   response: 77E076222B8033617E6
+- expected_values:
+    A4_ODO_MILEAGE_HR: 53883.504
+  response: 77E076222B803363270
