@@ -434,7 +434,7 @@
   "signals": [
     {"id": "A4_SIM_CARD_SIM_CARD", "path": "Engine", "fmt": {"bix": 8, "len": 8, "max": 255, "unit": "scalar" }, "name": "SIM card, SIM card in main unit"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "028D"}, "freq": 1, "filter": { "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "028D"}, "freq": 1, "filter": { "to": 2022 },
   "signals": [
     {"id": "A4_ECU_TEMP", "path": "Engine", "fmt": { "len": 16, "max": 150, "min": -40, "div": 10, "sign": true, "unit": "celsius" }, "name": "Control module temperature"}
   ]},
@@ -862,7 +862,7 @@
   "signals": [
     {"id": "A4_PQ35_POST_INJ_3_START", "path": "Engine", "fmt": { "len": 16, "max": 655.34, "min": -655.36, "div": 50, "sign": true, "unit": "degrees" }, "name": "Post-injection 3 start position"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1135"}, "freq": 5, "filter": { "to": 2009 },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1135"}, "freq": 5, "filter": { "to": 2009 },
   "signals": [
     {"id": "A4_EARLY_COOLANT_T", "path": "Engine", "fmt": { "len": 16, "max": 300, "div": 10, "unit": "celsius" }, "name": "Coolant temperature at radiator outlet"}
   ]},
