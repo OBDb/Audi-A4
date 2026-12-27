@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.22214C
+test_cases:
+- expected_values:
+    A4_MQB_DL382_CLUTCH_1_P: 2.7
+  response: 7E90462214C25
