@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     A4_TQ_TRANSMITTING_FUNCTION: 0
   response: '7E9056221050000'
+- expected_values:
+    A4_TQ_TRANSMITTING_FUNCTION: 13.5
+  response: '7E9056221050087'

@@ -1,5 +1,8 @@
 command_id: 7E1.7E9.2270D6
 test_cases:
 - expected_values:
+    A4_AUX_HYDRAULIC_PMP: 96
+  response: 7E9056270D60389
+- expected_values:
     A4_AUX_HYDRAULIC_PMP: 256
   response: 7E9056270D6086D

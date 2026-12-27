@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     A4_DRIVING_RES_INDEX: -128
   response: '7E90462210800'
+- expected_values:
+    A4_DRIVING_RES_INDEX: -127
+  response: '7E90462210801'
