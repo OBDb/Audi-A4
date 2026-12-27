@@ -1,5 +1,8 @@
 command_id: 7E1.7E9.222104
 test_cases:
 - expected_values:
+    A4_ATF_T: 51
+  response: 7E9046221045B
+- expected_values:
     A4_ATF_T: 53
   response: 7E9046221045D

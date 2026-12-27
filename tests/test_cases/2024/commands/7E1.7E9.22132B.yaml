@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     A4_MQB_DL382_P_SENSOR_2_T: 36
   response: 7E90562132B0024
+- expected_values:
+    A4_MQB_DL382_P_SENSOR_2_T: 37
+  response: 7E90562132B0025

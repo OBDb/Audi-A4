@@ -1,5 +1,8 @@
 command_id: 7E1.7E9.22F40D
 test_cases:
 - expected_values:
+    A4_VSS_7E1: 0
+  response: 7E90462F40D00
+- expected_values:
     A4_VSS_7E1: 36
   response: 7E90462F40D24
