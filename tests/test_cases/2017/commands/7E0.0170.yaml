@@ -87,7 +87,7 @@ test_cases:
 - expected_values:
     BP_A_ACT: 99.78125
     BP_A_ACT_SUP: 1
-    BP_A_CMD: 79.8125
+    BP_A_CMD: 79.90625
     BP_A_CMD_SUP: 0
     BP_A_SUP: 0
     BP_B_ACT: 0
@@ -96,7 +96,7 @@ test_cases:
     BP_B_CMD_SUP: 0
     BP_B_SUP: 0
   response: |-
-    7E8100C41700209FA0C
+    7E8100C41700209FD0C
     7E82179000000000000
 - expected_values:
     BP_A_ACT: 128.90625
