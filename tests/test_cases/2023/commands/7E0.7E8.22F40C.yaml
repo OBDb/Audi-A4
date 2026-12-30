@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.22F40C
+test_cases:
+- expected_values:
+    A4_RPM: 927.75
+  response: 7E80562F40C0E7F
+- expected_values:
+    A4_RPM: 945.25
+  response: 7E80562F40C0EC5
+- expected_values:
+    A4_RPM: 991.5
+  response: 7E80562F40C0F7E
+- expected_values:
+    A4_RPM: 1217.75
+  response: 7E80562F40C1307
+- expected_values:
+    A4_RPM: 1550.5
+  response: 7E80562F40C183A

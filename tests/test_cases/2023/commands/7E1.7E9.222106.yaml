@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.222106
+test_cases:
+- expected_values:
+    A4_VSS_HR: 54.6
+  response: '7E9056221061554'

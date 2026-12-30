@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.224380
+test_cases:
+- expected_values:
+    A4_ENG_TRQ_REQ_2: 3
+  response: 7E805624380001E
+- expected_values:
+    A4_ENG_TRQ_REQ_2: 11.6
+  response: '7E8056243800074'
+- expected_values:
+    A4_ENG_TRQ_REQ_2: 13.6
+  response: '7E8056243800088'
+- expected_values:
+    A4_ENG_TRQ_REQ_2: 50.6
+  response: 7E80562438001FA
+- expected_values:
+    A4_ENG_TRQ_REQ_2: 100
+  response: 7E80562438003E8

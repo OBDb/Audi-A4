@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.222029
+test_cases:
+- expected_values:
+    A4_PQ35_CHARGE_AIR_P_SPECIFIED: 63.44
+  response: '7E8056220290319'
+- expected_values:
+    A4_PQ35_CHARGE_AIR_P_SPECIFIED: 63.52
+  response: 7E805622029031A

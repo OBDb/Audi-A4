@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22437E
+test_cases:
+- expected_values:
+    A4_LOST_TQ_ADPT_DRIVING: 0
+  response: 7E80562437E0000

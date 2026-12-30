@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2210CA
+test_cases:
+- expected_values:
+    A4_ACCEL: 0
+  response: 7E8056210CA0000

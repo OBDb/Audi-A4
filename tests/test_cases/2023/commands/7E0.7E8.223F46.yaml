@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.223F46
+test_cases:
+- expected_values:
+    A4_ADPT_VAL_CYL3_FAST: 0
+  response: 7E805623F460000

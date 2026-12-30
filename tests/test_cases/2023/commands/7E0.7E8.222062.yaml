@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.222062
+test_cases:
+- expected_values:
+    A4_APP_POS2: 0.376
+  response: '7E8056220620178'
+- expected_values:
+    A4_APP_POS2: 0.547
+  response: '7E8056220620223'

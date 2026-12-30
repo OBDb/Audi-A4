@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.224381
+test_cases:
+- expected_values:
+    A4_LONG_TERM_FUEL_TRIM_IDLE: 0
+  response: '7E8056243810000'
+- expected_values:
+    A4_LONG_TERM_FUEL_TRIM_IDLE: -0.04
+  response: 7E805624381FFFC

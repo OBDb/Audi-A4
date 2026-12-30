@@ -1,0 +1,7 @@
+command_id: 70F.779.225236|fc=1
+test_cases:
+- expected_values:
+    A4_DRIVE_SHFT_SPD_SENS: 518
+  response: |-
+    7791009625236000004
+    779210C140400000000

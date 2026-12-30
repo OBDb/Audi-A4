@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.224267
+test_cases:
+- expected_values:
+    A4_DIRECT_INJECTIONS: 120037240
+  response: 7E80762426707279F78

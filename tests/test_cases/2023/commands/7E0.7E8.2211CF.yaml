@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.2211CF
+test_cases:
+- expected_values:
+    A4_BRAKE_BOOSTER_P: 236.05167
+  response: 7E8056211CF179B
+- expected_values:
+    A4_BRAKE_BOOSTER_P: 291.40252
+  response: 7E8056211CF1D24
+- expected_values:
+    A4_BRAKE_BOOSTER_P: 338.39411
+  response: 7E8056211CF21D7
+- expected_values:
+    A4_BRAKE_BOOSTER_P: 348.70647
+  response: 7E8056211CF22DF
+- expected_values:
+    A4_BRAKE_BOOSTER_P: 355.42514
+  response: 7E8056211CF238B
+- expected_values:
+    A4_BRAKE_BOOSTER_P: 380.07326
+  response: 7E8056211CF2602

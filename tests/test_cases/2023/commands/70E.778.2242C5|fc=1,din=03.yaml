@@ -1,0 +1,5 @@
+command_id: 70E.778.2242C5|fc=1,din=03
+test_cases:
+- expected_values:
+    A4_LEFT_CENTRAL_AIR_T: 4045
+  response: 778076242C5FFFFFFFF
