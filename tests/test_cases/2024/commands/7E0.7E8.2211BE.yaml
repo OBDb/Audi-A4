@@ -8,6 +8,9 @@ test_cases:
   response: 7E8056211BE000B
 - expected_values:
     A4_EOT_V2: null
+  response: 7E8056211BEFFF5
+- expected_values:
+    A4_EOT_V2: null
   response: 7E8056211BEFFF6
 - expected_values:
     A4_EOT_V2: null
