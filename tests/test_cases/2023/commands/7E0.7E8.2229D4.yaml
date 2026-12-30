@@ -4,11 +4,23 @@ test_cases:
     A4_ENG_TRQ_REQ_1: 0.1
   response: 7E8056229D40001
 - expected_values:
+    A4_ENG_TRQ_REQ_1: 1.2
+  response: 7E8056229D4000C
+- expected_values:
     A4_ENG_TRQ_REQ_1: 38.7
   response: 7E8056229D40183
 - expected_values:
     A4_ENG_TRQ_REQ_1: 39.8
   response: 7E8056229D4018E
+- expected_values:
+    A4_ENG_TRQ_REQ_1: 59.3
+  response: 7E8056229D40251
+- expected_values:
+    A4_ENG_TRQ_REQ_1: 59.9
+  response: 7E8056229D40257
+- expected_values:
+    A4_ENG_TRQ_REQ_1: 62
+  response: 7E8056229D4026C
 - expected_values:
     A4_ENG_TRQ_REQ_1: 66.2
   response: 7E8056229D40296

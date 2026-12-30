@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     A4_LAMBDA_OUTPUT: 0.00018
   response: 7E8076215D400061F99
+- expected_values:
+    A4_LAMBDA_OUTPUT: 0.00018
+  response: 7E8076215D400061FA7

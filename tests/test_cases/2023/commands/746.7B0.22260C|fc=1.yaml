@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     A4_CLIMATE_FR_L_DEFL_T: 0
   response: 7B00562260C00EC
+- expected_values:
+    A4_CLIMATE_FR_L_DEFL_T: 0.33333
+  response: 7B00562260C0137

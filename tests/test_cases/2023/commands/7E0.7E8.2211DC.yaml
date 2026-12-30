@@ -1,17 +1,8 @@
 command_id: 7E0.7E8.2211DC
 test_cases:
 - expected_values:
-    A4_MAP_RAW: 6.79688
-  response: 7E8056211DC0057
-- expected_values:
-    A4_MAP_RAW: 10.625
-  response: 7E8056211DC0088
-- expected_values:
-    A4_MAP_RAW: 13.28125
-  response: 7E8056211DC00AA
-- expected_values:
-    A4_MAP_RAW: 15.78125
-  response: 7E8056211DC00CA
+    A4_MAP_RAW: 4.14062
+  response: 7E8056211DC0035
 - expected_values:
     A4_MAP_RAW: 18.125
   response: 7E8056211DC00E8

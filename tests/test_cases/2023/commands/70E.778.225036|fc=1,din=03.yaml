@@ -1,6 +1,16 @@
 command_id: 70E.778.225036|fc=1,din=03
 test_cases:
 - expected_values:
+    A4_HUMIDITY_SENS_REL: 72.765
+  response: |-
+    778100C625036006A00
+    778219301E0020E00AA
+- expected_values:
+    A4_HUMIDITY_SENS_REL: 65.835
+  response: |-
+    778100C625036006B00
+    778218501D7021500AA
+- expected_values:
     A4_HUMIDITY_SENS_REL: 49.005
   response: |-
     778100C625036007400

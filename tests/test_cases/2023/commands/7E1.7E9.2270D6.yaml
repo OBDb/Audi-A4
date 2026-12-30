@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     A4_AUX_HYDRAULIC_PMP: 64
   response: 7E9056270D60264
+- expected_values:
+    A4_AUX_HYDRAULIC_PMP: 96
+  response: 7E9056270D6038A

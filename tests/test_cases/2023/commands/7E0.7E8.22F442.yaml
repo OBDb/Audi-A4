@@ -9,3 +9,9 @@ test_cases:
 - expected_values:
     A4_VPWR: 14.414
   response: 7E80562F442384E
+- expected_values:
+    A4_VPWR: 14.433
+  response: 7E80562F4423861
+- expected_values:
+    A4_VPWR: 14.453
+  response: 7E80562F4423875

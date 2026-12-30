@@ -1,5 +1,8 @@
 command_id: 7E1.7E9.221064
 test_cases:
 - expected_values:
+    A4_ANALYSIS_CLU_1_MAX_T: 2055
+  response: '7E9056210640708'
+- expected_values:
     A4_ANALYSIS_CLU_1_MAX_T: -2038
   response: 7E9056210640AF8

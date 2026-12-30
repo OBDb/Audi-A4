@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     A4_ANALYSIS_CLU_1_T_2: 512
   response: '7E9056210670064'
+- expected_values:
+    A4_ANALYSIS_CLU_1_T_2: 133.2
+  response: 7E905621067041A

@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     A4_CPL_CLU_TQ: 9220
   response: 779066213ED2404A0
+- expected_values:
+    A4_CPL_CLU_TQ: 9336
+  response: 779066213ED2478A0

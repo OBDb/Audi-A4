@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     A4_TIRE_RR_SPD_V3: 0
   response: '7E9056210030000'
+- expected_values:
+    A4_TIRE_RR_SPD_V3: 52.5
+  response: 7E905621003020D

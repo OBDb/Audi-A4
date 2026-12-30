@@ -5,3 +5,8 @@ test_cases:
   response: |-
     7791009625236000004
     779210C140400000000
+- expected_values:
+    A4_DRIVE_SHFT_SPD_SENS: 632.5
+  response: |-
+    7791009625236000004
+    77921F1140400000000

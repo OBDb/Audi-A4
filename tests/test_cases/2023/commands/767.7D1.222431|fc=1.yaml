@@ -4,3 +4,7 @@ test_cases:
     A4_GPS_SATS_TRACKED: 1
     A4_GPS_SATS_VISIBLE: 2
   response: 7D106622431020100
+- expected_values:
+    A4_GPS_SATS_TRACKED: 12
+    A4_GPS_SATS_VISIBLE: 4
+  response: 7D106622431040C0A

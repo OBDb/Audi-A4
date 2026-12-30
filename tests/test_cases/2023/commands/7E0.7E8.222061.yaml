@@ -6,3 +6,12 @@ test_cases:
 - expected_values:
     A4_APP_POS1: 0.928
   response: 7E80562206103A0
+- expected_values:
+    A4_APP_POS1: 1.134
+  response: 7E805622061046E
+- expected_values:
+    A4_APP_POS1: 1.141
+  response: '7E8056220610475'
+- expected_values:
+    A4_APP_POS1: 1.471
+  response: 7E80562206105BF

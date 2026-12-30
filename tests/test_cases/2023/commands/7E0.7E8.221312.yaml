@@ -4,6 +4,9 @@ test_cases:
     A4_FUEL_MASS_REQ_P_CTL: 0
   response: '7E8056213120000'
 - expected_values:
+    A4_FUEL_MASS_REQ_P_CTL: 0.10597
+  response: '7E8056213120005'
+- expected_values:
     A4_FUEL_MASS_REQ_P_CTL: 2.4585
   response: '7E8056213120074'
 - expected_values:
@@ -12,6 +15,15 @@ test_cases:
 - expected_values:
     A4_FUEL_MASS_REQ_P_CTL: -30.47697
   response: 7E805621312FA62
+- expected_values:
+    A4_FUEL_MASS_REQ_P_CTL: -20.4946
+  response: 7E805621312FC39
+- expected_values:
+    A4_FUEL_MASS_REQ_P_CTL: -0.55104
+  response: 7E805621312FFE6
+- expected_values:
+    A4_FUEL_MASS_REQ_P_CTL: -0.44507
+  response: 7E805621312FFEB
 - expected_values:
     A4_FUEL_MASS_REQ_P_CTL: -0.23313
   response: 7E805621312FFF5

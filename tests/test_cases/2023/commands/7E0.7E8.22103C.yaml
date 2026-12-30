@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.22103C
 test_cases:
 - expected_values:
+    A4_MQB_INT_MAN_P: 14218
+  response: 7E80562103C378A
+- expected_values:
     A4_MQB_INT_MAN_P: 14316
   response: 7E80562103C37EC
 - expected_values:
@@ -12,6 +15,12 @@ test_cases:
 - expected_values:
     A4_MQB_INT_MAN_P: 14394
   response: 7E80562103C383A
+- expected_values:
+    A4_MQB_INT_MAN_P: 14414
+  response: 7E80562103C384E
+- expected_values:
+    A4_MQB_INT_MAN_P: 14433
+  response: 7E80562103C3861
 - expected_values:
     A4_MQB_INT_MAN_P: 14746
   response: 7E80562103C399A

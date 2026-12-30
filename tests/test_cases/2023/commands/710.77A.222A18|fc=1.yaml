@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     A4_ENTIRE_ENERGY: 4607
   response: 77A06622A1800B3F6
+- expected_values:
+    A4_ENTIRE_ENERGY: 4607.7
+  response: 77A06622A1800B3FD

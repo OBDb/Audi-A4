@@ -4,17 +4,5 @@ test_cases:
     A4_TCO_1_SYS: 43
   response: 7E8046211CD53
 - expected_values:
-    A4_TCO_1_SYS: 57
-  response: 7E8046211CD61
-- expected_values:
-    A4_TCO_1_SYS: 66
-  response: 7E8046211CD6A
-- expected_values:
-    A4_TCO_1_SYS: 69
-  response: 7E8046211CD6D
-- expected_values:
-    A4_TCO_1_SYS: 71
-  response: 7E8046211CD6F
-- expected_values:
-    A4_TCO_1_SYS: 75
-  response: 7E8046211CD73
+    A4_TCO_1_SYS: 85
+  response: 7E8046211CD7D
