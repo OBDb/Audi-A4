@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22028D|f=2023-
+test_cases:
+- expected_values:
+    A4_ECU_TEMP_KELVIN: -40
+  response: 7E80562028D010E
+- expected_values:
+    A4_ECU_TEMP_KELVIN: -40
+  response: 7E80562028D0122
+- expected_values:
+    A4_ECU_TEMP_KELVIN: -40
+  response: 7E80562028D012C
+- expected_values:
+    A4_ECU_TEMP_KELVIN: -40
+  response: 7E80562028D0136

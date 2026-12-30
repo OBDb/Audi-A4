@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22202A
+test_cases:
+- expected_values:
+    A4_PQ35_CHARGE_AIR_P_ACTUAL: 79.68
+  response: 7E80562202A03E4
+- expected_values:
+    A4_PQ35_CHARGE_AIR_P_ACTUAL: 79.76
+  response: 7E80562202A03E5
+- expected_values:
+    A4_PQ35_CHARGE_AIR_P_ACTUAL: 79.84
+  response: 7E80562202A03E6
+- expected_values:
+    A4_PQ35_CHARGE_AIR_P_ACTUAL: 80.08
+  response: 7E80562202A03E9

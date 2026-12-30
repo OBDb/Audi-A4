@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.221067
+test_cases:
+- expected_values:
+    A4_ANALYSIS_CLU_1_T_2: 512
+  response: '7E9056210670064'

@@ -1,0 +1,5 @@
+command_id: 70E.778.222606|fc=1,din=03
+test_cases:
+- expected_values:
+    A4_CLT_FAN_ACTIVATION_ACT: 0
+  response: '778056226060000'

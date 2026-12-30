@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22395E
+test_cases:
+- expected_values:
+    A4_BRAKE_SYSTEM_VACUUM: 0
+  response: 7E80462395E00

@@ -1,0 +1,7 @@
+command_id: 7E1.7E9.221094
+test_cases:
+- expected_values:
+    A4_PQ35_GEAR_ACTUATOR_ADAPT_ENGAGED_POS_G4: 0
+  response: |-
+    7E9100B621094000000
+    7E92100000000000000

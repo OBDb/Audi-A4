@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22437F
+test_cases:
+- expected_values:
+    A4_LOST_TQ_ADPT_AC: 0
+  response: 7E80562437F0000

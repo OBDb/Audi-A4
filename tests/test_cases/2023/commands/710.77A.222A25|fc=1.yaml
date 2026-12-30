@@ -1,0 +1,5 @@
+command_id: 710.77A.222A25|fc=1
+test_cases:
+- expected_values:
+    A4_BAT_INTERNAL_RES_RAW: 4.6
+  response: 77A04622A2517

@@ -1,0 +1,5 @@
+command_id: 710.77A.224F00|fc=1
+test_cases:
+- expected_values:
+    A4_GEN_V_ACT: 10.6
+  response: 77A04624F0000

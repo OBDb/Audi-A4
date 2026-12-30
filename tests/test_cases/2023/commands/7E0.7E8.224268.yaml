@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.224268
+test_cases:
+- expected_values:
+    A4_PORT_INJ_INJECTIONS: 0
+  response: '7E80762426800000000'

@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2211D0
+test_cases:
+- expected_values:
+    A4_TCO_1_ST: 17
+  response: 7E8046211D039

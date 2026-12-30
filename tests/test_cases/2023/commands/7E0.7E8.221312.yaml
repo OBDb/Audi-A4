@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.221312
+test_cases:
+- expected_values:
+    A4_FUEL_MASS_REQ_P_CTL: 0
+  response: '7E8056213120000'
+- expected_values:
+    A4_FUEL_MASS_REQ_P_CTL: 2.4585
+  response: '7E8056213120074'
+- expected_values:
+    A4_FUEL_MASS_REQ_P_CTL: -172.7311
+  response: 7E805621312E02A
+- expected_values:
+    A4_FUEL_MASS_REQ_P_CTL: -30.47697
+  response: 7E805621312FA62
+- expected_values:
+    A4_FUEL_MASS_REQ_P_CTL: -0.23313
+  response: 7E805621312FFF5
+- expected_values:
+    A4_FUEL_MASS_REQ_P_CTL: -0.12716
+  response: 7E805621312FFFA

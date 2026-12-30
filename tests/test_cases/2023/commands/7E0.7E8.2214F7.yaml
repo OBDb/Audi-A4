@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2214F7
+test_cases:
+- expected_values:
+    A4_PQ35_EXHAUST_GAS_T_SENSOR_2: null
+  response: 7E8056214F70000

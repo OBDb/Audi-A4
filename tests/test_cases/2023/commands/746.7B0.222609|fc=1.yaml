@@ -1,0 +1,5 @@
+command_id: 746.7B0.222609|fc=1
+test_cases:
+- expected_values:
+    A4_AAT_746: 17
+  response: 7B00562260900AA

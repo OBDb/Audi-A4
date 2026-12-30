@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2210F4
+test_cases:
+- expected_values:
+    A4_MIS_PER_1000_3: 404
+  response: 7E8056210F40194
+- expected_values:
+    A4_MIS_PER_1000_3: 405
+  response: 7E8056210F40195
+- expected_values:
+    A4_MIS_PER_1000_3: 408
+  response: 7E8056210F40198

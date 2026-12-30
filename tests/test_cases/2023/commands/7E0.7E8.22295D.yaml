@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22295D
+test_cases:
+- expected_values:
+    A4_LOAD_SHIFT_FLAPS_SPEC: 1
+  response: 7E80462295D01

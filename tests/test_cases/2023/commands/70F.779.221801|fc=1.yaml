@@ -1,0 +1,5 @@
+command_id: 70F.779.221801|fc=1
+test_cases:
+- expected_values:
+    A4_CPL_SENS_SPD: 521.5
+  response: '7790762180100000413'

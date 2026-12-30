@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22F442
+test_cases:
+- expected_values:
+    A4_VPWR: 14.316
+  response: 7E80562F44237EC
+- expected_values:
+    A4_VPWR: 14.394
+  response: 7E80562F442383A
+- expected_values:
+    A4_VPWR: 14.414
+  response: 7E80562F442384E

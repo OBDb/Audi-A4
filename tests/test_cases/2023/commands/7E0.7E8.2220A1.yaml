@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.2220A1
+test_cases:
+- expected_values:
+    A4_PQ35_CALCULATED_OIL_T: -40
+  response: 7E8056220A100B4
+- expected_values:
+    A4_PQ35_CALCULATED_OIL_T: -40
+  response: 7E8056220A100D2
+- expected_values:
+    A4_PQ35_CALCULATED_OIL_T: -40
+  response: 7E8056220A100F0
+- expected_values:
+    A4_PQ35_CALCULATED_OIL_T: -40
+  response: 7E8056220A100FA
+- expected_values:
+    A4_PQ35_CALCULATED_OIL_T: -39
+  response: 7E8056220A10118

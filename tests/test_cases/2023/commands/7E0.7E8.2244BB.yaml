@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2244BB
+test_cases:
+- expected_values:
+    A4_ERROR_CNT_BAD_FUEL: 0
+  response: 7E8076244BB00000000

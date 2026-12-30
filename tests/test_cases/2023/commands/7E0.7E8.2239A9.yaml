@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2239A9
+test_cases:
+- expected_values:
+    A4_OXYGEN_CTRL_ADPT: 6.92
+  response: 7E8056239A902B4
