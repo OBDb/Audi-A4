@@ -7,8 +7,20 @@ test_cases:
     A4_VSS: 5
   response: 7E80462F40D05
 - expected_values:
+    A4_VSS: 15
+  response: 7E80462F40D0F
+- expected_values:
     A4_VSS: 16
   response: 7E80462F40D10
+- expected_values:
+    A4_VSS: 19
+  response: 7E80462F40D13
+- expected_values:
+    A4_VSS: 50
+  response: 7E80462F40D32
+- expected_values:
+    A4_VSS: 52
+  response: 7E80462F40D34
 - expected_values:
     A4_VSS: 56
   response: 7E80462F40D38

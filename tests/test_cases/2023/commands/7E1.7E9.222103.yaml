@@ -1,5 +1,8 @@
 command_id: 7E1.7E9.222103
 test_cases:
 - expected_values:
+    A4_MQB_TCM_TRANSMISSION_OUTPUT_SPD: 449
+  response: '7E9056221030704'
+- expected_values:
     A4_MQB_TCM_TRANSMISSION_OUTPUT_SPD: 453
   response: '7E9056221030714'

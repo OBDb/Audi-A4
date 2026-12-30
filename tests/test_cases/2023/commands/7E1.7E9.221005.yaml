@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     A4_VSS_ESP: 0
   response: '7E9056210050000'
+- expected_values:
+    A4_VSS_ESP: 52.79
+  response: 7E905621005149F

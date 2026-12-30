@@ -10,8 +10,20 @@ test_cases:
     A4_ENG_TRQ_REQ_2: 13.6
   response: '7E8056243800088'
 - expected_values:
+    A4_ENG_TRQ_REQ_2: 31.5
+  response: 7E805624380013B
+- expected_values:
     A4_ENG_TRQ_REQ_2: 50.6
   response: 7E80562438001FA
 - expected_values:
+    A4_ENG_TRQ_REQ_2: 82.5
+  response: '7E8056243800339'
+- expected_values:
     A4_ENG_TRQ_REQ_2: 100
   response: 7E80562438003E8
+- expected_values:
+    A4_ENG_TRQ_REQ_2: 105.2
+  response: 7E805624380041C
+- expected_values:
+    A4_ENG_TRQ_REQ_2: -20.8
+  response: 7E805624380FF30

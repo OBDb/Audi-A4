@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     A4_CABIN_T: 18.2
   response: 7B00562261300B6
+- expected_values:
+    A4_CABIN_T: 18.9
+  response: 7B00562261300BD

@@ -12,3 +12,12 @@ test_cases:
 - expected_values:
     A4_ECU_TEMP_KELVIN: -40
   response: 7E80562028D0136
+- expected_values:
+    A4_ECU_TEMP_KELVIN: -40
+  response: 7E80562028D0154
+- expected_values:
+    A4_ECU_TEMP_KELVIN: -40
+  response: 7E80562028D0172
+- expected_values:
+    A4_ECU_TEMP_KELVIN: -40
+  response: 7E80562028D017C

@@ -9,3 +9,18 @@ test_cases:
 - expected_values:
     A4_MIS_PER_1000_3: 408
   response: 7E8056210F40198
+- expected_values:
+    A4_MIS_PER_1000_3: 423
+  response: 7E8056210F401A7
+- expected_values:
+    A4_MIS_PER_1000_3: 430
+  response: 7E8056210F401AE
+- expected_values:
+    A4_MIS_PER_1000_3: 432
+  response: 7E8056210F401B0
+- expected_values:
+    A4_MIS_PER_1000_3: 446
+  response: 7E8056210F401BE
+- expected_values:
+    A4_MIS_PER_1000_3: 458
+  response: 7E8056210F401CA

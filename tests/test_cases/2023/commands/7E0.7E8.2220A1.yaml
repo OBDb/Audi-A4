@@ -15,3 +15,18 @@ test_cases:
 - expected_values:
     A4_PQ35_CALCULATED_OIL_T: -39
   response: 7E8056220A10118
+- expected_values:
+    A4_PQ35_CALCULATED_OIL_T: -39
+  response: 7E8056220A10136
+- expected_values:
+    A4_PQ35_CALCULATED_OIL_T: -39
+  response: 7E8056220A1014A
+- expected_values:
+    A4_PQ35_CALCULATED_OIL_T: -39
+  response: 7E8056220A10172
+- expected_values:
+    A4_PQ35_CALCULATED_OIL_T: -39
+  response: 7E8056220A10190
+- expected_values:
+    A4_PQ35_CALCULATED_OIL_T: -39
+  response: 7E8056220A101A4

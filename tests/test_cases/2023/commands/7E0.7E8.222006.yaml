@@ -1,11 +1,23 @@
 command_id: 7E0.7E8.222006
 test_cases:
 - expected_values:
+    A4_PQ35_OIL_FILL_LEVEL: 3.54
+  response: 7E805622006003B
+- expected_values:
     A4_PQ35_OIL_FILL_LEVEL: 4.08
   response: '7E8056220060044'
 - expected_values:
     A4_PQ35_OIL_FILL_LEVEL: 4.2
   response: '7E8056220060046'
 - expected_values:
+    A4_PQ35_OIL_FILL_LEVEL: 4.32
+  response: '7E8056220060048'
+- expected_values:
+    A4_PQ35_OIL_FILL_LEVEL: 4.38
+  response: '7E8056220060049'
+- expected_values:
     A4_PQ35_OIL_FILL_LEVEL: 4.56
   response: 7E805622006004C
+- expected_values:
+    A4_PQ35_OIL_FILL_LEVEL: 4.92
+  response: '7E8056220060052'

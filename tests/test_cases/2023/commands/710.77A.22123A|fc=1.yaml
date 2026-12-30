@@ -6,3 +6,9 @@ test_cases:
   response: |-
     77A100B62123A0000B7
     77A21020000B3E6AAAA
+- expected_values:
+    A4_BZE_Q_ELAD: 4606.1
+    A4_BZE_Q_LAD: 4685.6
+  response: |-
+    77A100B62123A0000B7
+    77A21080000B3EDAAAA

@@ -1,5 +1,8 @@
 command_id: 7E1.7E9.222002
 test_cases:
 - expected_values:
+    A4_ENG_TQ_7E1: 58
+  response: 7E905622002003A
+- expected_values:
     A4_ENG_TQ_7E1: 173
   response: 7E90562200200AD

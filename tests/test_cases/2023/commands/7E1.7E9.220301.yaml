@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     A4_CTRL_MODULE_T_7E1: 24
   response: '7E90462030140'
+- expected_values:
+    A4_CTRL_MODULE_T_7E1: 31
+  response: '7E90462030147'

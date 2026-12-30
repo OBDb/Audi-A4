@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     A4_MANUAL_ENG_STARTS: 2523
   response: 7E80562299809DB
+- expected_values:
+    A4_MANUAL_ENG_STARTS: 2524
+  response: 7E80562299809DC

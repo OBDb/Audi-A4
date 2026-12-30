@@ -1,5 +1,8 @@
 command_id: 713.77D.222B29
 test_cases:
 - expected_values:
+    A4_STEER_ANGLE: -0.729
+  response: 77D05622B29FD27
+- expected_values:
     A4_STEER_ANGLE: -0.638
   response: 77D05622B29FD82

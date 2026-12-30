@@ -1,5 +1,8 @@
 command_id: 7E0.7E8.2210F3|din=03
 test_cases:
 - expected_values:
+    A4_PQ35_DPF_DIFF_P_2: 5552
+  response: 7E8056210F315B0
+- expected_values:
     A4_PQ35_DPF_DIFF_P_2: 5848
   response: 7E8056210F316D8

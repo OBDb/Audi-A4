@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     A4_MQB_DL382_CLUTCH_1_P: 6.3
   response: 7E90462214C49
+- expected_values:
+    A4_MQB_DL382_CLUTCH_1_P: 6.5
+  response: 7E90462214C4B

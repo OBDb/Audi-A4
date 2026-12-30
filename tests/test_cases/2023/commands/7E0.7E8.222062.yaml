@@ -4,5 +4,14 @@ test_cases:
     A4_APP_POS2: 0.376
   response: '7E8056220620178'
 - expected_values:
+    A4_APP_POS2: 0.487
+  response: 7E80562206201E7
+- expected_values:
     A4_APP_POS2: 0.547
   response: '7E8056220620223'
+- expected_values:
+    A4_APP_POS2: 0.554
+  response: 7E805622062022A
+- expected_values:
+    A4_APP_POS2: 0.718
+  response: 7E80562206202CE

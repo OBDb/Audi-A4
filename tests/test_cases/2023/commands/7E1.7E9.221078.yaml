@@ -1,5 +1,8 @@
 command_id: 7E1.7E9.221078
 test_cases:
 - expected_values:
+    A4_PQ35_CLUTCH_2_CHAR_CURVE_SHIFT: 2.00704
+  response: '7E9056210780008'
+- expected_values:
     A4_PQ35_CLUTCH_2_CHAR_CURVE_SHIFT: 2.75968
   response: 7E905621078000B

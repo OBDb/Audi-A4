@@ -4,6 +4,15 @@ test_cases:
     A4_EXH_GAS_T: 491
   response: 7E80562F43C14BE
 - expected_values:
+    A4_EXH_GAS_T: 503.3
+  response: 7E80562F43C1539
+- expected_values:
+    A4_EXH_GAS_T: 526.8
+  response: 7E80562F43C1624
+- expected_values:
+    A4_EXH_GAS_T: 533.3
+  response: 7E80562F43C1665
+- expected_values:
     A4_EXH_GAS_T: 541.4
   response: 7E80562F43C16B6
 - expected_values:

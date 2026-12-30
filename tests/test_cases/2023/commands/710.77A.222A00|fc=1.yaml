@@ -1,5 +1,8 @@
 command_id: 710.77A.222A00|fc=1
 test_cases:
 - expected_values:
+    A4_SSB_VT: 15.1
+  response: 77A04622A002D
+- expected_values:
     A4_SSB_VT: 15.5
   response: 77A04622A0031

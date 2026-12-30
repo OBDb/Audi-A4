@@ -8,13 +8,7 @@ test_cases:
   response: '7E8056212001322'
 - expected_values:
     A4_EA888B_BOOST_P_CTRL_1: 59.01
-  response: 7E80562120015D7
-- expected_values:
-    A4_EA888B_BOOST_P_CTRL_1: 59.01
   response: 7E80562120015DF
 - expected_values:
-    A4_EA888B_BOOST_P_CTRL_1: 61.82
-  response: '7E8056212001666'
-- expected_values:
-    A4_EA888B_BOOST_P_CTRL_1: 64.63
-  response: '7E8056212001768'
+    A4_EA888B_BOOST_P_CTRL_1: 81.49
+  response: 7E8056212001D3B

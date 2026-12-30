@@ -2,4 +2,7 @@ command_id: 746.7B0.222607|fc=1
 test_cases:
 - expected_values:
     A4_CLIMATE_RAD_FAN_CMD_DUTY: 0.4
+  response: 7B005622607012C
+- expected_values:
+    A4_CLIMATE_RAD_FAN_CMD_DUTY: 0.4
   response: 7B005622607016C

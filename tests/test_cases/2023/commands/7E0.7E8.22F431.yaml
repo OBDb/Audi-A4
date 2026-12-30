@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     A4_CLR_DIST: 22862
   response: 7E80562F431594E
+- expected_values:
+    A4_CLR_DIST: 22863
+  response: 7E80562F431594F

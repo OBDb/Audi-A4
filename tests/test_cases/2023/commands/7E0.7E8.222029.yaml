@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     A4_PQ35_CHARGE_AIR_P_SPECIFIED: 63.52
   response: 7E805622029031A
+- expected_values:
+    A4_PQ35_CHARGE_AIR_P_SPECIFIED: 63.6
+  response: 7E805622029031B

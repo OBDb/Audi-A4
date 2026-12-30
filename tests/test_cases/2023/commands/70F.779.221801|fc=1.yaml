@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     A4_CPL_SENS_SPD: 521.5
   response: '7790762180100000413'
+- expected_values:
+    A4_CPL_SENS_SPD: 615
+  response: 77907621801000004CE
