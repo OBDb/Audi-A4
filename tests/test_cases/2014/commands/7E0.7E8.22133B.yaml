@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22133B
+test_cases:
+- expected_values:
+    A4_PQ35_CAMS_SPD: 70.5
+  response: 7E80562133B00EB
+- expected_values:
+    A4_PQ35_CAMS_SPD: 71.1
+  response: 7E80562133B00ED

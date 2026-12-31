@@ -1,0 +1,8 @@
+command_id: 7E1.7E9.222110
+test_cases:
+- expected_values:
+    A4_ENG_SPEC_TQ_DURING: 105
+  response: '7E9056221100069'
+- expected_values:
+    A4_ENG_SPEC_TQ_DURING: 65530
+  response: 7E905622110FFFA

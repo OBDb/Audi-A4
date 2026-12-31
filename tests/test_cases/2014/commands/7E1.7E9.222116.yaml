@@ -1,0 +1,8 @@
+command_id: 7E1.7E9.222116
+test_cases:
+- expected_values:
+    A4_ACCEL_7E1: -0.2
+  response: 7E905622116FFFE
+- expected_values:
+    A4_ACCEL_7E1: -0.1
+  response: 7E905622116FFFF

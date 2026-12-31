@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.227095
+test_cases:
+- expected_values:
+    A4_ADPT_CNT_CLU_E: 69
+  response: '7E90462709545'

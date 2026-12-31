@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.221002
+test_cases:
+- expected_values:
+    A4_AC_COMP_T: 2.7
+  response: 7E805621002001B
+- expected_values:
+    A4_AC_COMP_T: 2.8
+  response: 7E805621002001C
+- expected_values:
+    A4_AC_COMP_T: 3
+  response: 7E805621002001E
+- expected_values:
+    A4_AC_COMP_T: 3.1
+  response: 7E805621002001F
+- expected_values:
+    A4_AC_COMP_T: 3.5
+  response: '7E8056210020023'

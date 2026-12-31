@@ -1,0 +1,8 @@
+command_id: 7E1.7E9.22102A
+test_cases:
+- expected_values:
+    A4_CLU_CENTER_CENTRAL_T: -27367
+  response: 7E90562102A1995
+- expected_values:
+    A4_CLU_CENTER_CENTRAL_T: 13345
+  response: 7E90562102A2134

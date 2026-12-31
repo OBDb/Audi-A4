@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221509
+test_cases:
+- expected_values:
+    A4_AMBIENT_AIR_P: 971.139
+  response: '7E8056215096145'
+- expected_values:
+    A4_AMBIENT_AIR_P: 973.635
+  response: '7E8056215096185'
+- expected_values:
+    A4_AMBIENT_AIR_P: 974.844
+  response: 7E80562150961A4

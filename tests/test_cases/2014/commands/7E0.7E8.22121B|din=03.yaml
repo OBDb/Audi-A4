@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22121B|din=03
+test_cases:
+- expected_values:
+    A4_POST_INJ_2: 3.0292
+  response: 7E80562121B1D95
+- expected_values:
+    A4_POST_INJ_2: 3.1424
+  response: 7E80562121B1EB0

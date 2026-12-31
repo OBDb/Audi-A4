@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221515
+test_cases:
+- expected_values:
+    A4_CAT_T_CALC: 640
+  response: 7E8046215158A
+- expected_values:
+    A4_CAT_T_CALC: 705
+  response: '7E80462151597'
+- expected_values:
+    A4_CAT_T_CALC: 745
+  response: 7E8046215159F

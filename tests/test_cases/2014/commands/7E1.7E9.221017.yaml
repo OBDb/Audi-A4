@@ -1,0 +1,8 @@
+command_id: 7E1.7E9.221017
+test_cases:
+- expected_values:
+    A4_PQ35_ROAD_RESISTANCE: -31
+  response: '7E9056210170080'
+- expected_values:
+    A4_PQ35_ROAD_RESISTANCE: -31
+  response: 7E905621017008C

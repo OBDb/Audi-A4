@@ -1,0 +1,8 @@
+command_id: 7E1.7E9.222102
+test_cases:
+- expected_values:
+    A4_MQB_TCM_TRANSMISSION_INPUT_SPD: 1558
+  response: '7E9056221021858'
+- expected_values:
+    A4_MQB_TCM_TRANSMISSION_INPUT_SPD: 1968
+  response: 7E9056221021EC0

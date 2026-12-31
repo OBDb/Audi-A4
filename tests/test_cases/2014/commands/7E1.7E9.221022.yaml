@@ -1,0 +1,8 @@
+command_id: 7E1.7E9.221022
+test_cases:
+- expected_values:
+    A4_TCM_TQ_LOSSES: 4
+  response: '7E9056210220004'
+- expected_values:
+    A4_TCM_TQ_LOSSES: 5
+  response: '7E9056210220005'

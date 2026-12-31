@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.221065
+test_cases:
+- expected_values:
+    A4_CYL_HEAD_T: 105.74
+  response: 7E8056210650C47
+- expected_values:
+    A4_CYL_HEAD_T: 138.14
+  response: 7E8056210650CFB
+- expected_values:
+    A4_CYL_HEAD_T: 144.98
+  response: 7E8056210650D21
+- expected_values:
+    A4_CYL_HEAD_T: 153.08
+  response: 7E8056210650D4E
+- expected_values:
+    A4_CYL_HEAD_T: 175.94
+  response: 7E8056210650DCD
+- expected_values:
+    A4_CYL_HEAD_T: 193.58
+  response: 7E8056210650E2F

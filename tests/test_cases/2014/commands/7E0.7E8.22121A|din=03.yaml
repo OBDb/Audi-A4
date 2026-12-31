@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22121A|din=03
+test_cases:
+- expected_values:
+    A4_PRE_INJ_3_ACTIVATION: 1.3216
+  response: 7E80562121A0CE8
+- expected_values:
+    A4_PRE_INJ_3_ACTIVATION: 1.384
+  response: 7E80562121A0D84

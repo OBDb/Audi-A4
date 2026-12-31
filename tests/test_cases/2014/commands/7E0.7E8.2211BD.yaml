@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.2211BD
+test_cases:
+- expected_values:
+    A4_OIL_LEVEL_WARN: 1.1848
+  response: 7E8056211BD0B92
+- expected_values:
+    A4_OIL_LEVEL_WARN: 1.216
+  response: 7E8056211BD0BE0
+- expected_values:
+    A4_OIL_LEVEL_WARN: 1.3416
+  response: 7E8056211BD0D1A
+- expected_values:
+    A4_OIL_LEVEL_WARN: 1.3728
+  response: 7E8056211BD0D68
+- expected_values:
+    A4_OIL_LEVEL_WARN: 1.4256
+  response: 7E8056211BD0DEC

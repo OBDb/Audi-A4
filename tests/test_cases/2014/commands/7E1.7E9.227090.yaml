@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.227090
+test_cases:
+- expected_values:
+    A4_FILL_P_CLU_D: 0
+  response: '7E90462709000'

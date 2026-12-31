@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221513
+test_cases:
+- expected_values:
+    A4_ECT_LINEAR: 48.62444
+  response: 7E80562151380D5
+- expected_values:
+    A4_ECT_LINEAR: 61.00242
+  response: '7E8056215139156'
+- expected_values:
+    A4_ECT_LINEAR: 75.89994
+  response: 7E805621513A533
+- expected_values:
+    A4_ECT_LINEAR: 83.75154
+  response: 7E805621513AFAB
