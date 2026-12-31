@@ -4,6 +4,18 @@ test_cases:
     A4_OUTSIDE_T: 11
   response: 77E0462220C7A
 - expected_values:
+    A4_OUTSIDE_T: 11.5
+  response: 77E0462220C7B
+- expected_values:
+    A4_OUTSIDE_T: 12
+  response: 77E0462220C7C
+- expected_values:
+    A4_OUTSIDE_T: 12.5
+  response: 77E0462220C7D
+- expected_values:
+    A4_OUTSIDE_T: 14.5
+  response: 77E0462220C81
+- expected_values:
     A4_OUTSIDE_T: 15.5
   response: 77E0462220C83
 - expected_values:
