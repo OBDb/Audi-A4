@@ -1,0 +1,5 @@
+command_id: 715.77F.222353
+test_cases:
+- expected_values:
+    A4_CRSH_FRONT: 0
+  response: 77F0462235300
