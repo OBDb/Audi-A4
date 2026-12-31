@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22112A
+test_cases:
+- expected_values:
+    A4_PQ35_COMP_TEST_CYL_2: 0
+  response: 7E80562112A0000

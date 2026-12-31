@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221069
+test_cases:
+- expected_values:
+    A4_PQ35_ENG_START_QTY: 14.3
+  response: '7E8056210690596'

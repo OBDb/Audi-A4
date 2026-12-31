@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221148
+test_cases:
+- expected_values:
+    A4_PQ35_FUEL_METER: 30.04
+  response: 7E8056211480BBC

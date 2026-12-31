@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     A4_AAT_746: 11
   response: 7B005622609006E
+- expected_values:
+    A4_AAT_746: 11.5
+  response: 7B0056226090073

@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2210E3
+test_cases:
+- expected_values:
+    A4_PQ35_TRQ_RED_EXH_T: 0.8192
+  response: 7E8056210E32000

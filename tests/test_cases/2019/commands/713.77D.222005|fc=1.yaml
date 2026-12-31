@@ -1,5 +1,8 @@
 command_id: 713.77D.222005|fc=1
 test_cases:
 - expected_values:
+    A4_P_BRAKE_SERVO_UNIT: -873.25
+  response: 77D05622005C96C
+- expected_values:
     A4_P_BRAKE_SERVO_UNIT: -803.8125
   response: 77D05622005CDC3

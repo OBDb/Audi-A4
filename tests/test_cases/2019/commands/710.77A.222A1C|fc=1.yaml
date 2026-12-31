@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     A4_GEN_CURRENT: 9
   response: 77A05622A1C0000
+- expected_values:
+    A4_GEN_CURRENT: 85.6
+  response: 77A05622A1C02FE

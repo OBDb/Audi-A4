@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2210E2
+test_cases:
+- expected_values:
+    A4_PQ35_WEAR_IDX: 5
+  response: 7E8056210E20005

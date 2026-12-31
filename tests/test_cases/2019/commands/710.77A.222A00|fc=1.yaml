@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     A4_SSB_VT: 10.6
   response: 77A04622A0000
+- expected_values:
+    A4_SSB_VT: 15.5
+  response: 77A04622A0031

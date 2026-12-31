@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221100
+test_cases:
+- expected_values:
+    A4_PQ35_INJ_DEV_CYL_3: 0.02
+  response: '7E8056211000002'

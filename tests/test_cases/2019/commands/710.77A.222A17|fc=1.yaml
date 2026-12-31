@@ -1,5 +1,8 @@
 command_id: 710.77A.222A17|fc=1
 test_cases:
 - expected_values:
+    A4_OVERALL_ENERGY: 5303.55
+  response: 77A06622A170013BB
+- expected_values:
     A4_OVERALL_ENERGY: 5308.8
   response: 77A06622A170013C0

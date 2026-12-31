@@ -1,5 +1,8 @@
 command_id: 746.7B0.222613|fc=1
 test_cases:
 - expected_values:
+    A4_CABIN_T: 21
+  response: 7B00562261300D2
+- expected_values:
     A4_CABIN_T: 25.6
   response: 7B0056226130100

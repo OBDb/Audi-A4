@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2210D2
+test_cases:
+- expected_values:
+    A4_PQ35_INJ_3_RAIL_P_2: 0.0188
+  response: 7E8056210D20178
