@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22106B
+test_cases:
+- expected_values:
+    A4_PQ35_LIM_TRQ: 123.6
+  response: 7E80562106B04D4

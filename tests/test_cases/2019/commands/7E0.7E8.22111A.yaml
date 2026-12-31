@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22111A
+test_cases:
+- expected_values:
+    A4_PQ35_FUEL_FLOW: 0.78
+  response: 7E80562111A004E

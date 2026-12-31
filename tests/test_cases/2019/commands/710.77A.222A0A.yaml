@@ -1,5 +1,8 @@
 command_id: 710.77A.222A0A
 test_cases:
 - expected_values:
+    A4_SSB_BAT_T: 10
+  response: 77A04622A0A32
+- expected_values:
     A4_SSB_BAT_T: 11
   response: 77A04622A0A33

@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22117E
+test_cases:
+- expected_values:
+    A4_PQ35_TURB_ACT_1_B1: 81.92
+  response: 7E80562117E2000

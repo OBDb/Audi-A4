@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221184
+test_cases:
+- expected_values:
+    A4_PSN_EDGE_REL_AD_CAM_1: -0.4375
+  response: 7E807621184FFF98CCD

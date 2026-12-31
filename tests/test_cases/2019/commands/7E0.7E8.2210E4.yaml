@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2210E4
+test_cases:
+- expected_values:
+    A4_PQ35_REG_FACTOR: 0.8192
+  response: 7E8056210E42000

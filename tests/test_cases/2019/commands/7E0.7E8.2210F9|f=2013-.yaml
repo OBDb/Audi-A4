@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2210F9|f=2013-
+test_cases:
+- expected_values:
+    A4_PQ35_DPF_OUT_T: 76
+  response: 7E8056210F90DA3

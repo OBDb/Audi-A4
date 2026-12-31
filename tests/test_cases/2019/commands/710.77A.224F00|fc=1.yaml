@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     A4_GEN_V_ACT: 11.7
   response: 77A04624F000B
+- expected_values:
+    A4_GEN_V_ACT: 15.3
+  response: 77A04624F002F

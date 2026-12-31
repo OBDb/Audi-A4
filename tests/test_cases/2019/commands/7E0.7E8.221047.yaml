@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221047
+test_cases:
+- expected_values:
+    A4_PQ35_ENG_TRQ: 43
+  response: 7E80562104701AE

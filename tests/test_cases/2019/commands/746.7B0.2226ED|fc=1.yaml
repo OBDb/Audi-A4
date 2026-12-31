@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     A4_AIR_POLUTION: 0
   response: 7B0046226ED00
+- expected_values:
+    A4_AIR_POLUTION: 1.4
+  response: 7B0046226ED0E

@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221114
+test_cases:
+- expected_values:
+    A4_PQ35_COOL_FAN_2_DUTY: 0
+  response: '7E8056211140000'

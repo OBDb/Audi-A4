@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     A4_SSB_T: 8
   response: 77A04622A0B30
+- expected_values:
+    A4_SSB_T: 9
+  response: 77A04622A0B31
