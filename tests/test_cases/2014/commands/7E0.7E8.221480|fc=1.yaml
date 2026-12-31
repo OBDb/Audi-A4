@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221480|fc=1
+test_cases:
+- expected_values:
+    A4_MIS_CNT_3: 0
+  response: '7E806621480000000'

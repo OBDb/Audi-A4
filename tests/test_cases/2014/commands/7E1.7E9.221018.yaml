@@ -1,0 +1,8 @@
+command_id: 7E1.7E9.221018
+test_cases:
+- expected_values:
+    A4_PQ35_DRIVING_STRATEGY_MOUNTAIN_FACTOR: 0
+  response: '7E9056210180080'
+- expected_values:
+    A4_PQ35_DRIVING_STRATEGY_MOUNTAIN_FACTOR: 0
+  response: 7E905621018008C

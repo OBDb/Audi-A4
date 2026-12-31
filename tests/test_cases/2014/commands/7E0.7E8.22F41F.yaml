@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22F41F
+test_cases:
+- expected_values:
+    A4_RUNTM: 105
+  response: 7E80562F41F0069
+- expected_values:
+    A4_RUNTM: 140
+  response: 7E80562F41F008C
+- expected_values:
+    A4_RUNTM: 165
+  response: 7E80562F41F00A5
+- expected_values:
+    A4_RUNTM: 201
+  response: 7E80562F41F00C9

@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221644
+test_cases:
+- expected_values:
+    A4_LATERAL_ACCEL: 0.02
+  response: '7E8056216440002'
+- expected_values:
+    A4_LATERAL_ACCEL: 0.05
+  response: '7E8056216440005'
+- expected_values:
+    A4_LATERAL_ACCEL: 0.16
+  response: '7E8056216440010'

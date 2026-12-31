@@ -1,0 +1,8 @@
+command_id: 7E1.7E9.222131
+test_cases:
+- expected_values:
+    A4_TORQUE_CONVERTER_SLIP_TCM: 5
+  response: '7E9056221310005'
+- expected_values:
+    A4_TORQUE_CONVERTER_SLIP_TCM: -367
+  response: 7E905622131FE91

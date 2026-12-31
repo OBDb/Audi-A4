@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2211BB
+test_cases:
+- expected_values:
+    A4_OIL_CRIT: 3.4644
+  response: 7E8056211BB21D5
+- expected_values:
+    A4_OIL_CRIT: 3.9392
+  response: 7E8056211BB2678

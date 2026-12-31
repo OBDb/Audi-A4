@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.221160
+test_cases:
+- expected_values:
+    A4_ODO_HD: 153118.277
+  response: '7E80762116009206645'
+- expected_values:
+    A4_ODO_HD: 153119.386
+  response: 7E80762116009206A9A
+- expected_values:
+    A4_ODO_HD: 153120.216
+  response: 7E80762116009206DD8
+- expected_values:
+    A4_ODO_HD: 153120.803
+  response: '7E80762116009207023'
+- expected_values:
+    A4_ODO_HD: 153121.806
+  response: 7E8076211600920740E
+- expected_values:
+    A4_ODO_HD: 153123.05
+  response: 7E807621160092078EA

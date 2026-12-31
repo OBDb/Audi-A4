@@ -1,0 +1,8 @@
+command_id: 7E1.7E9.222104
+test_cases:
+- expected_values:
+    A4_ATF_T: 18
+  response: 7E9046221043A
+- expected_values:
+    A4_ATF_T: 35
+  response: 7E9046221044B

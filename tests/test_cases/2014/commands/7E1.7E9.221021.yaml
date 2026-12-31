@@ -1,0 +1,8 @@
+command_id: 7E1.7E9.221021
+test_cases:
+- expected_values:
+    A4_TCM_DRAG_TQ: 2
+  response: '7E9056210210002'
+- expected_values:
+    A4_TCM_DRAG_TQ: 4
+  response: '7E9056210210004'

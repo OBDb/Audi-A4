@@ -1,0 +1,8 @@
+command_id: 7E1.7E9.221013
+test_cases:
+- expected_values:
+    A4_CURRENT_TYPE_DRIVER: 135
+  response: '7E9056210130087'
+- expected_values:
+    A4_CURRENT_TYPE_DRIVER: 158
+  response: 7E905621013009E

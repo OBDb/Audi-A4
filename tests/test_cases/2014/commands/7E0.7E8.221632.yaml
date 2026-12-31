@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221632
+test_cases:
+- expected_values:
+    A4_EOT_MEAS: 25.3
+  response: 7E8056216320BA8
+- expected_values:
+    A4_EOT_MEAS: 31.4
+  response: 7E8056216320BE5
+- expected_values:
+    A4_EOT_MEAS: 64.6
+  response: 7E8056216320D31
+- expected_values:
+    A4_EOT_MEAS: 70.8
+  response: 7E8056216320D6F

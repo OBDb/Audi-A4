@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.221037
+test_cases:
+- expected_values:
+    A4_CURRENT_SOLENOID: 0
+  response: '7E9056210370000'

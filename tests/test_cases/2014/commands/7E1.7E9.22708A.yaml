@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.22708A
+test_cases:
+- expected_values:
+    A4_FAST_FILL_TIME_CLU_B: -10
+  response: 7E90462708AFB

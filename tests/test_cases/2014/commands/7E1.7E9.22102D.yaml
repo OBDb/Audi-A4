@@ -1,0 +1,8 @@
+command_id: 7E1.7E9.22102D
+test_cases:
+- expected_values:
+    A4_MQB_DQ200_P_SUPPLY_ACTUAL_P_AD_VALUE: 1664
+  response: 7E90562102D8006
+- expected_values:
+    A4_MQB_DQ200_P_SUPPLY_ACTUAL_P_AD_VALUE: 3520
+  response: 7E90562102DC00D

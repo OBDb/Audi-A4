@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.227084
+test_cases:
+- expected_values:
+    A4_FILL_P_CLU: -10
+  response: 7E904627084FF

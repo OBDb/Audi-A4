@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.221025
+test_cases:
+- expected_values:
+    A4_CURRENT_N218_P_CTRL_4: 850
+  response: '7E9056210252134'

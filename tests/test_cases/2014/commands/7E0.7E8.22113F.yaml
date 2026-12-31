@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.22113F
+test_cases:
+- expected_values:
+    A4_FUEL_CONS: 0
+  response: 7E80562113F0000
+- expected_values:
+    A4_FUEL_CONS: 4.22
+  response: 7E80562113F01A6
+- expected_values:
+    A4_FUEL_CONS: 6.53
+  response: 7E80562113F028D
+- expected_values:
+    A4_FUEL_CONS: 9.9
+  response: 7E80562113F03DE
+- expected_values:
+    A4_FUEL_CONS: 10.59
+  response: 7E80562113F0423
+- expected_values:
+    A4_FUEL_CONS: 29.98
+  response: 7E80562113F0BB6

@@ -1,0 +1,8 @@
+command_id: 7E1.7E9.22102B
+test_cases:
+- expected_values:
+    A4_PQ35_CLUTCH_1_T: 31
+  response: 7E90462102B1F
+- expected_values:
+    A4_PQ35_CLUTCH_1_T: 32
+  response: 7E90462102B20

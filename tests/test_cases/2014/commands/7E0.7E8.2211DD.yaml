@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.2211DD
+test_cases:
+- expected_values:
+    A4_INT_MANIFOLD_P_CMD: 200.54688
+  response: 7E8056211DD0A07
+- expected_values:
+    A4_INT_MANIFOLD_P_CMD: 212.34375
+  response: 7E8056211DD0A9E
+- expected_values:
+    A4_INT_MANIFOLD_P_CMD: 432.03125
+  response: 7E8056211DD159A
+- expected_values:
+    A4_INT_MANIFOLD_P_CMD: 874.6875
+  response: 7E8056211DD2BBC
+- expected_values:
+    A4_INT_MANIFOLD_P_CMD: 985.39062
+  response: 7E8056211DD3145

@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22123C|din=03
+test_cases:
+- expected_values:
+    A4_PQ35_OIL_DYN_LAST: 0
+  response: 7E80562123C0000

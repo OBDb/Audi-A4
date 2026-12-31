@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.221139
+test_cases:
+- expected_values:
+    A4_MEAN_INJ_QUANTITY: 158.96
+  response: 7E8056211393E18
+- expected_values:
+    A4_MEAN_INJ_QUANTITY: 159.43
+  response: 7E8056211393E47
+- expected_values:
+    A4_MEAN_INJ_QUANTITY: 162.67
+  response: 7E8056211393F8B
+- expected_values:
+    A4_MEAN_INJ_QUANTITY: 163.84
+  response: '7E8056211394000'
+- expected_values:
+    A4_MEAN_INJ_QUANTITY: 170.14
+  response: '7E8056211394276'

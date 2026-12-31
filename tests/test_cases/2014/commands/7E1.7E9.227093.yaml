@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.227093
+test_cases:
+- expected_values:
+    A4_ADPT_CNT_FAST_FILL_D: 41
+  response: '7E90462709329'

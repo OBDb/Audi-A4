@@ -1,0 +1,8 @@
+command_id: 7E1.7E9.22F449
+test_cases:
+- expected_values:
+    A4_ACCEL_PEDAL_POS_7E1: 14.90196
+  response: 7E90462F44926
+- expected_values:
+    A4_ACCEL_PEDAL_POS_7E1: 27.45098
+  response: 7E90462F44946

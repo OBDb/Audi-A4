@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2215D4
+test_cases:
+- expected_values:
+    A4_LAMBDA_OUTPUT: 0.96387
+  response: 7E8056215D47B60
+- expected_values:
+    A4_LAMBDA_OUTPUT: 0.99515
+  response: 7E8056215D47F61
+- expected_values:
+    A4_LAMBDA_OUTPUT: 1
+  response: 7E8056215D48000
